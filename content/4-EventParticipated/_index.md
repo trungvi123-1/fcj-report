@@ -27,7 +27,3 @@ During the internship I took part in the following professional and community ev
 &emsp;**Role:** Attendee
 
 &emsp;**Highlights:** Keynote by Amazon CTO Werner Vogels; Agentic AI, data and application modernization; case studies from Techcombank and Katalon.
-
-### [Event 3](4.3-event3/)
-
-&emsp;To be updated.

@@ -24,7 +24,7 @@ The internship content (cloud computing, serverless, AI services) fits my major 
 
 **4. Learning and skill-development opportunities**
 
-The programme offers hands-on work on a real AWS account, from IAM, EC2 and S3 to Lambda, DynamoDB and Rekognition. Events such as AWS Cloud and AI Day Hanoi 2026 and FCAJ Community Day broadened my view of cloud/AI trends and connected me with the community.
+The programme offers hands-on work on a real AWS account, from IAM, EC2 and S3 to Lambda, DynamoDB and Rekognition. Events such as AWS Cloud and AI Day Hanoi 2026 broadened my view of cloud/AI trends and connected me with the community.
 
 **5. Culture and team spirit**
 

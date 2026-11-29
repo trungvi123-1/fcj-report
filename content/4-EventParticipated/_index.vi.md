@@ -27,7 +27,3 @@ Trong quá trình thực tập, em đã tham gia các sự kiện chuyên môn v
 &emsp;**Vai trò:** Người tham dự
 
 &emsp;**Nội dung chính:** Keynote của CTO Amazon Werner Vogels; Agentic AI, dữ liệu và hiện đại hóa ứng dụng; case study từ Techcombank và Katalon.
-
-### [Event 3](4.3-event3/)
-
-&emsp;Đang cập nhật.

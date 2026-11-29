@@ -24,7 +24,7 @@ Nội dung thực tập (điện toán đám mây, serverless, dịch vụ AI) p
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**
 
-Chương trình cho cơ hội thực hành trên tài khoản AWS thật, từ IAM, EC2, S3 đến Lambda, DynamoDB và Rekognition. Các sự kiện như AWS Cloud and AI Day Hanoi 2026 và FCAJ Community Day giúp mở rộng hiểu biết về xu hướng cloud/AI và kết nối với cộng đồng.
+Chương trình cho cơ hội thực hành trên tài khoản AWS thật, từ IAM, EC2, S3 đến Lambda, DynamoDB và Rekognition. Các sự kiện như AWS Cloud and AI Day Hanoi 2026 giúp mở rộng hiểu biết về xu hướng cloud/AI và kết nối với cộng đồng.
 
 **5. Văn hóa & tinh thần đồng đội**
 
