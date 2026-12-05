@@ -27,3 +27,13 @@ Trong quá trình thực tập, em đã tham gia các sự kiện chuyên môn v
 &emsp;**Vai trò:** Người tham dự
 
 &emsp;**Nội dung chính:** Keynote của CTO Amazon Werner Vogels; Agentic AI, dữ liệu và hiện đại hóa ứng dụng; case study từ Techcombank và Katalon.
+
+### [Event 3 – AWS re:Invent 2026 Watch & Build Party – TP. Hồ Chí Minh](4.3-event3/)
+
+&emsp;**Thời gian:** 09:00 – 12:00, ngày 05/12/2026
+
+&emsp;**Địa điểm:** Tầng 26 Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
+
+&emsp;**Nội dung chính:** Watch party AWS re:Invent 2026; Kiro và AI-SDLC; mini-hackathon fullstack 90 phút cùng Kiro.

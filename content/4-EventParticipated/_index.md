@@ -27,3 +27,13 @@ During the internship I took part in the following professional and community ev
 &emsp;**Role:** Attendee
 
 &emsp;**Highlights:** Keynote by Amazon CTO Werner Vogels; Agentic AI, data and application modernization; case studies from Techcombank and Katalon.
+
+### [Event 3 – AWS re:Invent 2026 Watch & Build Party – Ho Chi Minh City](4.3-event3/)
+
+&emsp;**Time:** 09:00 – 12:00, 05/12/2026
+
+&emsp;**Location:** 26th floor, Bitexco Financial Tower, Ho Chi Minh City
+
+&emsp;**Role:** Attendee
+
+&emsp;**Highlights:** AWS re:Invent 2026 watch party; Kiro and AI-SDLC; 90-minute fullstack mini-hackathon with Kiro.
