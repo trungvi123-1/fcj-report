@@ -6,24 +6,27 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Week 6 objectives
+### Focus of the week
 
-- Study cloud observability (CloudWatch, CloudTrail, Systems Manager).
-- Study serverless computing with AWS Lambda and Amazon API Gateway.
+Observability first — CloudWatch, CloudTrail and Systems Manager — then serverless with AWS Lambda and Amazon API Gateway. The two halves met in the Friday lab, where a small CRUD API had to be monitored like a real service.
 
-### Tasks carried out this week
+### Daily log
 
-| Day | Task | Start date | Completion date | References |
+| Day | Work done | Start | Finished | Reference |
 | --- | --- | --- | --- | --- |
-| Mon | Study CloudWatch (metrics, alarms, metric filters, Logs Insights) and CloudTrail for recording and auditing API activity. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue | Study AWS Systems Manager: Session Manager (no port 22 needed), Patch Manager and Run Command. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed | Study AWS Lambda: execution model, triggers, execution roles, memory/timeout, cold starts and Lambda Layers. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu | Study API Gateway: REST vs HTTP APIs, integrations, Lambda proxy integration, CORS, throttling and usage plans. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri | Hands-on: build a serverless CRUD API with API Gateway, Lambda (Python) and DynamoDB; write logs to CloudWatch and add an SNS alarm. | 23/10/2026 | In progress | <https://cloudjourney.awsstudygroup.com/> |
+| Mon 19/10 | Studied CloudWatch metrics, alarms, metric filters and Logs Insights, then CloudTrail as the audit trail of API activity. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue 20/10 | Studied Systems Manager: Session Manager, Patch Manager and Run Command, with the idea of managing a fleet without opening port 22. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed 21/10 | Studied Lambda: the execution model, triggers, execution roles, memory and timeout, cold starts and Layers. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu 22/10 | Studied API Gateway: REST versus HTTP APIs, integrations, Lambda proxy integration, CORS, throttling and usage plans. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri 23/10 | Built a serverless CRUD API with API Gateway, a Python Lambda and DynamoDB; wrote structured logs to CloudWatch, added an SNS alarm and tested the endpoints with curl. | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 6 results
+### What I got out of it
 
-- Understood how CloudWatch and CloudTrail work together for monitoring, logging and auditing.
-- Learned to use Session Manager for secure server access without SSH.
-- Understood how Lambda executes and how API Gateway routes requests to it.
-- The serverless CRUD lab is finishing its alarm and testing steps.
+- CloudWatch answers "is it healthy?" while CloudTrail answers "who changed it?" — both are needed and neither replaces the other.
+- An alarm without a metric filter on real logs is just decoration; the useful pattern is log event → metric → alarm → notification.
+- Lambda's execution role and resource policy are separate permissions, which explains a few confusing 403s during the lab.
+- API Gateway proxy integration is the shortest path from an HTTP request to a handler, but it also means the handler owns validation and error mapping.
+
+### Carried into next week
+
+The CRUD lab was completed on Friday; next week moved to event-driven architecture and the first proposal draft.

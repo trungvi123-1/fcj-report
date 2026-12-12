@@ -6,24 +6,27 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Mục tiêu tuần 6
+### Trọng tâm tuần
 
-- Tìm hiểu Cloud Observability (CloudWatch, CloudTrail, Systems Manager).
-- Tìm hiểu Serverless Computing với AWS Lambda và Amazon API Gateway.
+Trước hết là observability — CloudWatch, CloudTrail và Systems Manager — sau đó là serverless với AWS Lambda và Amazon API Gateway. Hai phần gặp nhau ở bài lab thứ Sáu: một API CRUD nhỏ phải được giám sát như một dịch vụ thật.
 
-### Công việc triển khai trong tuần
+### Nhật ký theo ngày
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| Thứ | Công việc đã làm | Bắt đầu | Hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Học CloudWatch (metric, alarm, metric filter, Logs Insights) và CloudTrail để ghi lại, kiểm toán hoạt động API. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| 3 | Học AWS Systems Manager: Session Manager (không cần mở port 22), Patch Manager và Run Command. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| 4 | Học AWS Lambda: mô hình thực thi, trigger, execution role, cấp phát bộ nhớ/timeout, cold start và Lambda Layers. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| 5 | Học API Gateway: REST API và HTTP API, integration, Lambda proxy, CORS, throttling và usage plan. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| 6 | Thực hành xây dựng Serverless CRUD API với API Gateway, Lambda (Python) và DynamoDB; ghi log ra CloudWatch và đặt alarm gửi SNS. | 23/10/2026 | Đang thực hiện | <https://cloudjourney.awsstudygroup.com/> |
+| T2 19/10 | Học CloudWatch metric, alarm, metric filter và Logs Insights; sau đó CloudTrail như dấu vết kiểm toán hoạt động API. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| T3 20/10 | Học Systems Manager: Session Manager, Patch Manager và Run Command, với mục tiêu quản lý cụm máy chủ mà không cần mở cổng 22. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| T4 21/10 | Học Lambda: mô hình thực thi, trigger, execution role, memory và timeout, cold start và Lambda Layer. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| T5 22/10 | Học API Gateway: REST API so với HTTP API, integration, Lambda proxy integration, CORS, throttling và usage plan. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| T6 23/10 | Dựng API CRUD serverless với API Gateway, Lambda Python và DynamoDB; ghi log có cấu trúc lên CloudWatch, thêm cảnh báo SNS và kiểm thử endpoint bằng curl. | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Kết quả đạt được
+### Kết quả và bài học
 
-- Hiểu cách CloudWatch và CloudTrail phối hợp để giám sát, ghi log và kiểm toán hệ thống.
-- Biết dùng Session Manager để truy cập máy chủ an toàn mà không cần SSH.
-- Nắm cách Lambda chạy và cách API Gateway định tuyến request tới Lambda.
-- Bài lab serverless CRUD API đang hoàn thiện phần alarm và kiểm thử.
+- CloudWatch trả lời câu hỏi "hệ thống có khỏe không?", CloudTrail trả lời "ai đã thay đổi?" — cần cả hai và không cái nào thay thế được nhau.
+- Một alarm không dựa trên metric filter từ log thật thì chỉ để trang trí; mô hình hữu ích là log → metric → alarm → thông báo.
+- Execution role và resource policy của Lambda là hai lớp quyền riêng biệt, giải thích vài lỗi 403 khó hiểu trong bài lab.
+- Proxy integration của API Gateway là đường ngắn nhất từ request HTTP đến handler, nhưng cũng có nghĩa handler phải tự lo validation và ánh xạ lỗi.
+
+### Chuyển sang tuần sau
+
+Bài lab CRUD hoàn thành trong thứ Sáu; tuần sau chuyển sang kiến trúc hướng sự kiện và bản proposal đầu tiên.
