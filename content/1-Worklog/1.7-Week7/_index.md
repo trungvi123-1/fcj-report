@@ -1,32 +1,32 @@
 ---
-title: "Week 7 Worklog"
+title: "Week 7 – Queues, events and a proposal on paper"
 date: 2026-10-26
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Focus of the week
+### Goals for the week
 
-Event-driven architecture — SQS, SNS, EventBridge and Step Functions — and the first full draft of the workshop proposal with the team.
+Understand how services talk to each other without waiting, then turn the workshop idea into a proposal the team could actually follow.
 
-### Daily log
+### Work log
 
-| Day | Work done | Start | Finished | Reference |
+| Day | What I did | Start | Done | References |
 | --- | --- | --- | --- | --- |
-| Mon 26/10 | Studied Amazon SQS: standard versus FIFO queues, visibility timeout, long polling and Dead-Letter Queues; then SNS topics, fan-out and subscription types. | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue 27/10 | Studied EventBridge event buses, patterns and rules, then Step Functions state machines with retries and error handling. | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed 28/10 | Worked with the team on Proposal v1.0: problem statement, objectives, a preliminary architecture, an initial cost estimate and the main risks. | 28/10/2026 | 28/10/2026 | <https://workshop-sample.awsfcaj.com/> |
-| Thu 29/10 | Re-read the messaging notes and mapped what could go wrong in an image pipeline: retries, duplicate events, poison messages. | 29/10/2026 | 29/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri 30/10 | Finished the proposal sections assigned to me, wrote down the open questions for the mentor and started collecting references for Blog 1. | 30/10/2026 | 30/10/2026 | <https://workshop-sample.awsfcaj.com/> |
+| Mon 26/10 | Studied SQS standard and FIFO queues, visibility timeout, long polling and DLQs; then SNS topics, fan-out and subscription types. | 26/10/2026 | 26/10/2026 | <https://docs.aws.amazon.com/sqs/> |
+| Tue 27/10 | Studied EventBridge event buses, patterns and rules, then Step Functions state machines with retries and error branches. | 27/10/2026 | 27/10/2026 | <https://docs.aws.amazon.com/step-functions/> |
+| Wed 28/10 | Drafted Proposal v1.0 with the team: problem, objectives, a first architecture, cost assumptions and risks. | 28/10/2026 | 28/10/2026 | <https://workshop-sample.awsfcaj.com/> |
+| Thu 29/10 | Mapped the failure cases of an image pipeline: duplicate events, retries, poison messages and what should go to a DLQ. | 29/10/2026 | 29/10/2026 | <https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html> |
+| Fri 30/10 | Finished my proposal sections, listed open questions for the mentor and started gathering references for Blog 1. | 30/10/2026 | 30/10/2026 | <https://workshop-sample.awsfcaj.com/> |
 
-### What I got out of it
+### Results
 
-- A visibility timeout that is too short turns a slow consumer into duplicate work; a DLQ is how a queue admits that it cannot process something.
-- SNS is for broadcasting, SQS is for buffering — a fan-out design usually needs both.
-- Step Functions makes retries and error branches visible instead of hiding them inside code.
-- Writing the proposal forced the team to agree on scope before architecture, which saved rework later.
+- A short visibility timeout can turn a slow consumer into duplicate work; a DLQ makes that visible.
+- SNS broadcasts, SQS buffers. A fan-out design often needs both.
+- Step Functions is useful when the retry logic should be visible outside the code.
+- Writing the proposal first forced the team to agree on scope before arguing about services.
 
-### Carried into next week
+### Notes for next week
 
-Proposal v1.0 was handed in; next week added Infrastructure as Code, the Hugo report site, a Bedrock trial and the three team blogs.
+Next week adds CloudFormation and SAM, sets up the report site and publishes the three team blogs. Bedrock is also on the list, but the quota may be a problem.

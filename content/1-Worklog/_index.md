@@ -6,30 +6,22 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This page is my personal log for the **13 weeks** of the internship (14/09/2026 – 14/12/2026). Every week follows the same shape: what I focused on, a day-by-day record of the work, the results and lessons, and what carried over to the following week.
+This is my own record of the 13 weeks I spent with FCAJ (14/09/2026 – 14/12/2026). Rather than a flat list, I grouped the weeks into three stages so the direction of the internship is easier to see.
 
-**Week 1:** [Getting started with AWS, IAM, EC2 & EBS](1.1-week1/)
+### Stage 1 – Foundations (weeks 1–4)
 
-**Week 2:** [Amazon VPC & Amazon S3](1.2-week2/)
+The first month was about the pieces every later design depends on: account security, networking, storage, databases and content delivery.
 
-**Week 3:** [RDS, DynamoDB, ElastiCache & Elastic Load Balancing](1.3-week3/)
+[Week 1 – Starting with guardrails](1.1-week1/) · [Week 2 – Drawing the network first](1.2-week2/) · [Week 3 – Data, load and a day at Cloud Day](1.3-week3/) · [Week 4 – DNS, CDN and the workshop question](1.4-week4/)
 
-**Week 4:** [Route 53, CloudFront & choosing the workshop topic](1.4-week4/)
+### Stage 2 – From services to a proposal (weeks 5–9)
 
-**Week 5:** [The Security pillar of Well-Architected](1.5-week5/)
+The second stage moved from individual services to architecture decisions: security layers, observability, event-driven design, infrastructure as code and the AI service choice.
 
-**Week 6:** [Observability, Lambda & API Gateway](1.6-week6/)
+[Week 5 – Security beyond the checkbox](1.5-week5/) · [Week 6 – Making the system observable](1.6-week6/) · [Week 7 – Queues, events and a proposal on paper](1.7-week7/) · [Week 8 – From clicking to code](1.8-week8/) · [Week 9 – The week Bedrock said no](1.9-week9/)
 
-**Week 7:** [Event-driven architecture & Proposal v1.0](1.7-week7/)
+### Stage 3 – Build, submit, finish (weeks 10–13)
 
-**Week 8:** [CloudFormation, AWS SAM & the three blog posts](1.8-week8/)
+The last month was the workshop build, the report, the submission and the review cycle.
 
-**Week 9:** [Amazon Rekognition & Proposal v2.0](1.9-week9/)
-
-**Week 10:** [Building the ImageGuard workshop](1.10-week10/)
-
-**Week 11:** [Finishing the personal report](1.11-week11/)
-
-**Week 12:** [Workshop submission & peer review](1.12-week12/)
-
-**Week 13:** [Finalizing & submitting the report](1.13-week13/)
+[Week 10 – Building ImageGuard](1.10-week10/) · [Week 11 – The report is part of the work](1.11-week11/) · [Week 12 – Submit, review, clean up, re:Invent](1.12-week12/) · [Week 13 – The last mile](1.13-week13/)

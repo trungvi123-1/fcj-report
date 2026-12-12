@@ -1,32 +1,32 @@
 ---
-title: "Week 5 Worklog"
+title: "Week 5 – Security beyond the checkbox"
 date: 2026-10-12
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Focus of the week
+### Goals for the week
 
-The Security pillar of the AWS Well-Architected Framework: identity, encryption, threat detection and private connectivity. Alongside it, I started collecting material for the first technical blog post.
+Security was the theme, but I did not want to memorise a list of services. I wanted to see the layers: who can do what, how data is protected, how bad traffic is filtered and how private traffic stays private. I also started looking for a topic for the first blog post.
 
-### Daily log
+### Work log
 
-| Day | Work done | Start | Finished | Reference |
+| Day | What I did | Start | Done | References |
 | --- | --- | --- | --- | --- |
-| Mon 12/10 | Studied advanced IAM: permission boundaries, Service Control Policies, policy condition keys and IAM Identity Center. | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue 13/10 | Studied KMS — symmetric and asymmetric CMKs, envelope encryption and key policies — together with Secrets Manager and SSM Parameter Store. | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed 14/10 | Studied AWS WAF managed rules and rate limiting, AWS Shield and Amazon GuardDuty as the threat-detection layer. | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu 15/10 | Studied VPC gateway endpoints for S3 and DynamoDB, interface endpoints through PrivateLink, and endpoint policies. | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri 16/10 | Read reference material and collected candidate topics for the first technical blog post. | 16/10/2026 | 16/10/2026 | <https://workshop-sample.awsfcaj.com/> |
+| Mon 12/10 | Studied permission boundaries, SCPs, policy condition keys and IAM Identity Center; wrote a short note on when each one is the right tool. | 12/10/2026 | 12/10/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/> |
+| Tue 13/10 | Studied KMS key types, envelope encryption, key policies, Secrets Manager and SSM Parameter Store. | 13/10/2026 | 13/10/2026 | <https://docs.aws.amazon.com/kms/> |
+| Wed 14/10 | Studied WAF managed rules and rate limiting, Shield and GuardDuty; drew the difference between prevention and detection. | 14/10/2026 | 14/10/2026 | <https://docs.aws.amazon.com/waf/> |
+| Thu 15/10 | Studied VPC gateway endpoints for S3 and DynamoDB, interface endpoints through PrivateLink and endpoint policies. | 15/10/2026 | 15/10/2026 | <https://docs.aws.amazon.com/privatelink/> |
+| Fri 16/10 | Collected references and possible angles for the first blog post; kept the security notes for the workshop proposal. | 16/10/2026 | 16/10/2026 | <https://aws.amazon.com/blogs/security/> |
 
-### What I got out of it
+### Results
 
-- Permission boundaries and SCPs answer different questions: what a principal may do at all, versus what an account may do inside an organisation.
-- Envelope encryption explains why KMS keys never leave the service while the data key travels with the object.
-- WAF, Shield and GuardDuty are complementary layers — perimeter filtering, DDoS absorption and behavioural detection.
-- A gateway endpoint is not the same as an interface endpoint, and choosing the right one changes both the route table and the cost.
+- Permission boundaries limit a principal; SCPs limit an account inside an organisation. They are not interchangeable.
+- Envelope encryption made the KMS model click: the data key does the work, the CMK protects the data key.
+- WAF and GuardDuty answer different questions: "should this request arrive?" and "is something behaving strangely?"
+- A gateway endpoint is not an interface endpoint, and the choice affects routing as well as cost.
 
-### Carried into next week
+### Notes for next week
 
-No lab was due this week, so the notes went straight into the security section of the workshop proposal draft; next week moved to observability and serverless.
+Next week is observability and serverless. I want to build the CRUD lab with logs and an alarm from the start, not add them at the end.

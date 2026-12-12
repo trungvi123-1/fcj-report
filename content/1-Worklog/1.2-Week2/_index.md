@@ -1,33 +1,33 @@
 ---
-title: "Week 2 Worklog"
+title: "Week 2 – Drawing the network first"
 date: 2026-09-21
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Focus of the week
+### Goals for the week
 
-Two connected topics: the network layer with Amazon VPC and object storage with Amazon S3. The week also had an extracurricular highlight — the Buildrathon Kickoff on Saturday, my first contact with AI agent tooling and with the RAG concepts behind the team's later Bedrock blog.
+I wanted to stop treating VPC as a list of components and see it as a diagram: traffic comes in, a route decides where it goes, and a rule decides whether it is allowed. After that, the week moved to S3 and ended with the Buildrathon Kickoff on Saturday.
 
-### Daily log
+### Work log
 
-| Day | Work done | Start | Finished | Reference |
+| Day | What I did | Start | Done | References |
 | --- | --- | --- | --- | --- |
-| Mon 21/09 | Broke VPC down into IPv4 CIDR blocks, subnet sizing and the public/private subnet split; traced how an Internet Gateway and route tables make a subnet public. | 21/09/2026 | 21/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue 22/09 | Studied NAT Gateway versus NAT Instance, Elastic IP allocation, and where Network ACLs stop traffic compared with security groups. | 22/09/2026 | 22/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed 23/09 | Built a two-AZ VPC with public and private subnets, an Internet Gateway, a NAT Gateway and custom route tables; confirmed that a private EC2 instance could reach the Internet while staying unreachable from outside. | 23/09/2026 | 23/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu 24/09 | Studied S3: the object storage model, bucket naming rules, storage classes and when each one makes sense, plus versioning, Object Lock and lifecycle transitions. | 24/09/2026 | 24/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri 25/09 | Hosted a static website on S3; wrote the bucket policy, configured CORS for the assets and added a lifecycle rule for old versions. | 25/09/2026 | 25/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Sat 26/09 | Attended the Buildrathon Kickoff (FCAJ × CMC Global) at the AWS Vietnam office: Buildathon rules, a Cloud/AI career talkshow and a hands-on AI agent challenge covering prompt engineering, RAG and Knowledge Bases. | 26/09/2026 | 26/09/2026 | - |
+| Mon 21/09 | Split a VPC into CIDR blocks, subnets and route tables on paper first; then checked the same layout in the console. | 21/09/2026 | 21/09/2026 | <https://docs.aws.amazon.com/vpc/latest/userguide/> |
+| Tue 22/09 | Compared NAT Gateway with NAT Instance, allocated an Elastic IP, and wrote down where NACLs and security groups sit in the path. | 22/09/2026 | 22/09/2026 | <https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nacl.html> |
+| Wed 23/09 | Built a two-AZ VPC with public and private subnets, an Internet Gateway, a NAT Gateway and custom route tables; tested outbound access from a private instance. | 23/09/2026 | 23/09/2026 | <https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html> |
+| Thu 24/09 | Studied S3 storage classes, bucket naming, versioning, Object Lock and lifecycle rules. | 24/09/2026 | 24/09/2026 | <https://docs.aws.amazon.com/s3/> |
+| Fri 25/09 | Hosted a static site on S3, wrote the bucket policy, configured CORS and added a lifecycle rule for old versions. | 25/09/2026 | 25/09/2026 | <https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html> |
+| Sat 26/09 | Attended the Buildrathon Kickoff (FCAJ × CMC Global): Buildathon rules, a career talkshow and a hands-on AI agent challenge with prompt engineering, RAG and Knowledge Bases. | 26/09/2026 | 26/09/2026 | - |
 
-### What I got out of it
+### Results
 
-- How a packet actually leaves a private subnet: route table → NAT Gateway → Internet Gateway, and why each piece is billed differently.
-- The NACL/security-group distinction became concrete: stateless rules on the subnet boundary, stateful rules on the instance.
-- S3 is more than a bucket: versioning, lifecycle rules and bucket policies are what make it usable in a real project.
-- The Buildrathon gave me a first look at RAG and Knowledge Bases; that vocabulary later made the team's Bedrock blog topic much easier to follow.
+- The VPC diagram finally matched the console: I could trace a packet from a private instance to the Internet and back.
+- NAT Gateway is convenient but billed by the hour, a detail I noted before leaving the lab running.
+- The S3 lab produced a working static page; the bucket still stayed private except for the policy I wrote.
+- The Buildrathon gave me my first hands-on contact with RAG and Knowledge Bases.
 
-### Carried into next week
+### Notes for next week
 
-The VPC and S3 labs were both completed; next week moved to the database layer and to high availability.
+Next week is databases and load balancing. I want to keep a small comparison table between Multi-AZ and read replicas.

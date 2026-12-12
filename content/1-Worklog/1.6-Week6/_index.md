@@ -1,32 +1,32 @@
 ---
-title: "Week 6 Worklog"
+title: "Week 6 – Making the system observable"
 date: 2026-10-19
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Focus of the week
+### Goals for the week
 
-Observability first — CloudWatch, CloudTrail and Systems Manager — then serverless with AWS Lambda and Amazon API Gateway. The two halves met in the Friday lab, where a small CRUD API had to be monitored like a real service.
+Two goals: learn how to see what a system is doing, then build something serverless and watch it. CloudWatch, CloudTrail and Systems Manager came first; Lambda and API Gateway came second.
 
-### Daily log
+### Work log
 
-| Day | Work done | Start | Finished | Reference |
+| Day | What I did | Start | Done | References |
 | --- | --- | --- | --- | --- |
-| Mon 19/10 | Studied CloudWatch metrics, alarms, metric filters and Logs Insights, then CloudTrail as the audit trail of API activity. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue 20/10 | Studied Systems Manager: Session Manager, Patch Manager and Run Command, with the idea of managing a fleet without opening port 22. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Wed 21/10 | Studied Lambda: the execution model, triggers, execution roles, memory and timeout, cold starts and Layers. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu 22/10 | Studied API Gateway: REST versus HTTP APIs, integrations, Lambda proxy integration, CORS, throttling and usage plans. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri 23/10 | Built a serverless CRUD API with API Gateway, a Python Lambda and DynamoDB; wrote structured logs to CloudWatch, added an SNS alarm and tested the endpoints with curl. | 23/10/2026 | 23/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon 19/10 | Studied CloudWatch metrics, alarms, metric filters and Logs Insights; then CloudTrail and the difference between monitoring and auditing. | 19/10/2026 | 19/10/2026 | <https://docs.aws.amazon.com/cloudwatch/> |
+| Tue 20/10 | Studied Session Manager, Patch Manager and Run Command; tested a shell session without opening port 22. | 20/10/2026 | 20/10/2026 | <https://docs.aws.amazon.com/systems-manager/> |
+| Wed 21/10 | Studied the Lambda execution model, triggers, execution roles, memory, timeout, cold starts and Layers. | 21/10/2026 | 21/10/2026 | <https://docs.aws.amazon.com/lambda/> |
+| Thu 22/10 | Studied REST versus HTTP APIs, Lambda proxy integration, CORS, throttling and usage plans. | 22/10/2026 | 22/10/2026 | <https://docs.aws.amazon.com/apigateway/> |
+| Fri 23/10 | Built a CRUD API with API Gateway, Python Lambda and DynamoDB; wrote structured logs, added an SNS alarm and tested the routes with curl. | 23/10/2026 | 23/10/2026 | <https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html> |
 
-### What I got out of it
+### Results
 
-- CloudWatch answers "is it healthy?" while CloudTrail answers "who changed it?" — both are needed and neither replaces the other.
-- An alarm without a metric filter on real logs is just decoration; the useful pattern is log event → metric → alarm → notification.
-- Lambda's execution role and resource policy are separate permissions, which explains a few confusing 403s during the lab.
-- API Gateway proxy integration is the shortest path from an HTTP request to a handler, but it also means the handler owns validation and error mapping.
+- CloudWatch tells me whether the service is healthy; CloudTrail tells me who changed it.
+- An alarm needs a real signal behind it. The useful chain is log event → metric filter → alarm → notification.
+- The Lambda execution role and the resource policy are separate permissions, which explained a 403 I hit during the lab.
+- Session Manager is now my preferred way into an instance when SSH is not necessary.
 
-### Carried into next week
+### Notes for next week
 
-The CRUD lab was completed on Friday; next week moved to event-driven architecture and the first proposal draft.
+Next week is event-driven architecture and the first proposal. I want to use the retry/DLQ idea in the workshop design.

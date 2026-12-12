@@ -1,32 +1,32 @@
 ---
-title: "Week 3 Worklog"
+title: "Week 3 – Data, load and a day at Cloud Day"
 date: 2026-09-28
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Focus of the week
+### Goals for the week
 
-This week covered the data layer — RDS, DynamoDB and ElastiCache — and the components that keep an application available, load balancing and Auto Scaling. Tuesday was also the AWS Cloud and AI Day Hanoi 2026 watch party at the AWS Vietnam office.
+This week had two halves: the data layer in the first half and availability in the second. Tuesday was different from a normal study day because I spent it at the AWS Cloud and AI Day Hanoi 2026 watch party.
 
-### Daily log
+### Work log
 
-| Day | Work done | Start | Finished | Reference |
+| Day | What I did | Start | Done | References |
 | --- | --- | --- | --- | --- |
-| Mon 28/09 | Studied Amazon RDS: the supported engines, Multi-AZ deployment and failover, read replicas, automated backups, snapshots and maintenance windows. | 28/09/2026 | 28/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Tue 29/09 | Spent the day at the Cloud and AI Day watch party, taking notes on agentic AI, data modernisation and the customer case studies; reviewed the DynamoDB notes in the evening — tables, partition and sort keys, GSIs/LSIs and capacity modes. | 29/09/2026 | 29/09/2026 | <https://cloudjourney.awsstudygroup.com/> <br> <https://aws.amazon.com/vi/events/cloud-day-hanoi/> |
-| Wed 30/09 | Studied Amazon ElastiCache with Redis and Memcached: cache-aside versus write-through, invalidation and the cases where a cache actually pays off. | 30/09/2026 | 30/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Thu 01/10 | Studied ALB and NLB, target groups, health checks and routing rules, then Auto Scaling groups, launch templates and scaling policies. | 01/10/2026 | 01/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| Fri 02/10 | Built a three-tier lab: an ALB in the public subnets, EC2 Auto Scaling in the private subnets and an RDS MySQL Multi-AZ instance; ran a small stress test and watched the scaling and failover behaviour. | 02/10/2026 | 02/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| Mon 28/09 | Read about RDS engines, Multi-AZ failover, read replicas, backups and maintenance windows. | 28/09/2026 | 28/09/2026 | <https://docs.aws.amazon.com/rds/> |
+| Tue 29/09 | Attended the Cloud and AI Day watch party all day; took notes on agentic AI, data modernisation and the customer case studies. Reviewed DynamoDB keys and capacity modes in the evening. | 29/09/2026 | 29/09/2026 | <https://aws.amazon.com/vi/events/cloud-day-hanoi/> |
+| Wed 30/09 | Studied ElastiCache with Redis and Memcached; compared cache-aside and write-through, and listed the cases where a cache is not worth it. | 30/09/2026 | 30/09/2026 | <https://docs.aws.amazon.com/elasticache/> |
+| Thu 01/10 | Studied ALB and NLB, target groups, health checks, Auto Scaling groups and scaling policies. | 01/10/2026 | 01/10/2026 | <https://docs.aws.amazon.com/elasticloadbalancing/> |
+| Fri 02/10 | Built a three-tier lab with an ALB, an Auto Scaling group and RDS MySQL Multi-AZ; ran a small load test and watched the target health change. | 02/10/2026 | 02/10/2026 | <https://docs.aws.amazon.com/autoscaling/> |
 
-### What I got out of it
+### Results
 
-- Multi-AZ is about availability while a read replica is about read throughput — two different problems that are easy to mix up.
-- DynamoDB design starts with the access pattern; choosing the partition and sort keys decides what queries are cheap later.
-- The keynote at Cloud and AI Day connected the services I was studying to real architecture decisions: agentic AI and data modernisation were the two themes I noted most.
-- A cache is not automatically an improvement — without an invalidation plan it only moves the staleness problem.
+- Multi-AZ and read replicas solve different problems: one is failover, the other is read capacity.
+- DynamoDB design is easier once I write the access pattern before the table.
+- The Cloud Day keynote connected the services I was studying to real architecture decisions.
+- A cache without an invalidation plan just moves stale data somewhere else.
 
-### Carried into next week
+### Notes for next week
 
-The three-tier lab was completed on Friday; next week moved to DNS, content delivery and the first discussion about the final workshop.
+Next week is DNS and CloudFront. The team also starts discussing the workshop topic, so I want to keep my notes short enough to compare options.

@@ -1,32 +1,32 @@
 ---
-title: "Worklog Tuần 3"
+title: "Tuần 3 – Dữ liệu, tải và một ngày ở Cloud Day"
 date: 2026-09-28
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Trọng tâm tuần
+### Mục tiêu tuần
 
-Tuần này xoay quanh lớp dữ liệu — RDS, DynamoDB và ElastiCache — cùng các thành phần giữ ứng dụng luôn sẵn sàng: cân bằng tải và Auto Scaling. Thứ Ba tôi còn dự buổi xem chung AWS Cloud and AI Day Hanoi 2026 tại văn phòng AWS Việt Nam.
+Tuần này có hai nửa: lớp dữ liệu ở đầu tuần và tính sẵn sàng ở cuối tuần. Thứ Ba khác những ngày còn lại vì tôi dành cả ngày ở buổi xem chung AWS Cloud and AI Day Hanoi 2026.
 
-### Nhật ký theo ngày
+### Nhật ký công việc
 
-| Thứ | Công việc đã làm | Bắt đầu | Hoàn thành | Nguồn tài liệu |
+| Thứ | Nội dung | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| T2 28/09 | Học Amazon RDS: các engine hỗ trợ, triển khai Multi-AZ và failover, read replica, sao lưu tự động, snapshot và maintenance window. | 28/09/2026 | 28/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T3 29/09 | Dành cả ngày tại buổi xem chung Cloud and AI Day, ghi chú về agentic AI, hiện đại hóa dữ liệu và các case study; buổi tối ôn lại DynamoDB — bảng, partition key/sort key, GSI/LSI và chế độ capacity. | 29/09/2026 | 29/09/2026 | <https://cloudjourney.awsstudygroup.com/> <br> <https://aws.amazon.com/vi/events/cloud-day-hanoi/> |
-| T4 30/09 | Học Amazon ElastiCache với Redis và Memcached: cache-aside so với write-through, cách vô hiệu hóa cache và khi nào cache thực sự đem lại lợi ích. | 30/09/2026 | 30/09/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T5 01/10 | Học ALB, NLB, target group, health check và routing rule; sau đó là Auto Scaling group, launch template và scaling policy. | 01/10/2026 | 01/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T6 02/10 | Dựng bài lab ba lớp: ALB ở public subnet, EC2 Auto Scaling ở private subnet và RDS MySQL Multi-AZ; chạy thử tải nhỏ để quan sát hành vi scale và failover. | 02/10/2026 | 02/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| T2 28/09 | Đọc về RDS engine, failover Multi-AZ, read replica, sao lưu và maintenance window. | 28/09/2026 | 28/09/2026 | <https://docs.aws.amazon.com/rds/> |
+| T3 29/09 | Dự buổi xem chung Cloud and AI Day cả ngày; ghi chú về agentic AI, hiện đại hóa dữ liệu và các case study. Buổi tối ôn lại DynamoDB key và capacity mode. | 29/09/2026 | 29/09/2026 | <https://aws.amazon.com/vi/events/cloud-day-hanoi/> |
+| T4 30/09 | Học ElastiCache với Redis và Memcached; so sánh cache-aside với write-through và liệt kê trường hợp không nên dùng cache. | 30/09/2026 | 30/09/2026 | <https://docs.aws.amazon.com/elasticache/> |
+| T5 01/10 | Học ALB, NLB, target group, health check, Auto Scaling group và scaling policy. | 01/10/2026 | 01/10/2026 | <https://docs.aws.amazon.com/elasticloadbalancing/> |
+| T6 02/10 | Dựng bài lab ba lớp với ALB, Auto Scaling group và RDS MySQL Multi-AZ; chạy thử tải nhỏ và quan sát trạng thái target thay đổi. | 02/10/2026 | 02/10/2026 | <https://docs.aws.amazon.com/autoscaling/> |
 
-### Kết quả và bài học
+### Kết quả
 
-- Multi-AZ giải quyết tính sẵn sàng, còn read replica giải quyết băng thông đọc — hai bài toán khác nhau nhưng rất dễ nhầm.
-- Thiết kế DynamoDB bắt đầu từ access pattern; chọn partition key và sort key quyết định về sau truy vấn nào rẻ.
-- Bài keynote tại Cloud and AI Day nối các dịch vụ tôi đang học với quyết định kiến trúc thật: agentic AI và hiện đại hóa dữ liệu là hai chủ đề tôi ghi chú nhiều nhất.
-- Cache không tự động là cải thiện — không có kế hoạch vô hiệu hóa thì chỉ chuyển vấn đề dữ liệu cũ sang chỗ khác.
+- Multi-AZ và read replica giải quyết hai bài toán khác nhau: một là failover, một là băng thông đọc.
+- Thiết kế DynamoDB dễ hơn khi tôi viết access pattern trước rồi mới tạo bảng.
+- Bài keynote ở Cloud Day nối các dịch vụ đang học với quyết định kiến trúc thật.
+- Cache không có kế hoạch vô hiệu hóa thì chỉ chuyển dữ liệu cũ sang chỗ khác.
 
-### Chuyển sang tuần sau
+### Ghi chú cho tuần sau
 
-Bài lab ba lớp hoàn thành trong thứ Sáu; tuần sau chuyển sang DNS, phân phối nội dung và bàn về đề tài workshop cuối kỳ.
+Tuần sau là DNS và CloudFront. Nhóm cũng bắt đầu bàn đề tài workshop, nên tôi muốn giữ ghi chú ngắn để dễ so sánh các phương án.

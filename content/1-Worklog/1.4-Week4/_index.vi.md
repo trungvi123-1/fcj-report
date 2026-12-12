@@ -1,32 +1,32 @@
 ---
-title: "Worklog Tuần 4"
+title: "Tuần 4 – DNS, CDN và câu hỏi workshop"
 date: 2026-10-05
 weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Trọng tâm tuần
+### Mục tiêu tuần
 
-DNS với Amazon Route 53 và phân phối nội dung với Amazon CloudFront, cùng buổi bàn đầu tiên của nhóm về đề tài workshop cuối kỳ.
+Tôi muốn hiểu một request tìm đúng chỗ như thế nào (Route 53) và đi đến đó nhanh ra sao (CloudFront). Mục tiêu thứ hai ít kỹ thuật hơn: bắt đầu thu hẹp đề tài cho workshop cuối kỳ.
 
-### Nhật ký theo ngày
+### Nhật ký công việc
 
-| Thứ | Công việc đã làm | Bắt đầu | Hoàn thành | Nguồn tài liệu |
+| Thứ | Nội dung | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| T2 05/10 | Học Route 53: đăng ký tên miền, hosted zone public/private, bản ghi A/AAAA/CNAME/Alias và các routing policy Simple, Weighted, Latency, Failover, Geolocation. | 05/10/2026 | 05/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T3 06/10 | Học CloudFront: edge location, regional edge cache, distribution với origin S3 và HTTP, Origin Access Control, chứng chỉ qua ACM. | 06/10/2026 | 06/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T4 07/10 | Tìm hiểu Lambda@Edge và CloudFront Functions, sau đó là cache behavior và nén nội dung như các công cụ tinh chỉnh phân phối. | 07/10/2026 | 07/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T5 08/10 | Tổng hợp trong tuần: lập bảng so sánh các routing policy của Route 53 và vẽ lại đường đi của một request CloudFront đến origin S3 qua OAC. | 08/10/2026 | 08/10/2026 | <https://cloudjourney.awsstudygroup.com/> |
-| T6 09/10 | Đọc yêu cầu workshop cùng nhóm và so sánh vài hướng đề tài; kiểm duyệt ảnh nổi bật vì Rekognition cung cấp sẵn khả năng moderation và labeling mà không cần huấn luyện mô hình, phạm vi cũng vừa với thời gian còn lại. | 09/10/2026 | 09/10/2026 | <https://workshop-sample.awsfcaj.com/> |
+| T2 05/10 | Học Route 53 hosted zone, các loại bản ghi và năm routing policy; lập một bảng so sánh nhỏ. | 05/10/2026 | 05/10/2026 | <https://docs.aws.amazon.com/route53/> |
+| T3 06/10 | Học CloudFront distribution, origin, Origin Access Control và chứng chỉ ACM. | 06/10/2026 | 06/10/2026 | <https://docs.aws.amazon.com/cloudfront/> |
+| T4 07/10 | Tìm hiểu Lambda@Edge, CloudFront Functions, cache behavior và nén nội dung. | 07/10/2026 | 07/10/2026 | <https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/lambda-at-the-edge.html> |
+| T5 08/10 | Lần lại đường đi của một request CloudFront từ edge đến origin S3 private qua OAC; ghi rõ khác biệt giữa OAC và bucket policy public. | 08/10/2026 | 08/10/2026 | <https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html> |
+| T6 09/10 | Đọc yêu cầu workshop cùng nhóm và so sánh vài hướng; kiểm duyệt ảnh có triển vọng vì Rekognition đã có sẵn moderation và labeling. | 09/10/2026 | 09/10/2026 | <https://workshop-sample.awsfcaj.com/> |
 
-### Kết quả và bài học
+### Kết quả
 
-- Alias record và hosted zone là chỗ Route 53 vượt ra khỏi "chỉ là DNS" và gắn với tài nguyên AWS.
-- OAC là thứ giúp bucket vẫn private trong khi CloudFront vẫn phân phối được — chi tiết làm nên tính bảo mật của mô hình static site.
-- Phân biệt giữa điều hướng lưu lượng ở tầng DNS và cache nó ở edge.
-- Chọn đề tài workshop chủ yếu là bài toán thu hẹp phạm vi: đủ nhỏ để hoàn thành, đủ giàu để thể hiện các dịch vụ đã học.
+- Alias record là chỗ Route 53 bắt đầu gắn với tài nguyên AWS thay vì chỉ là DNS thuần.
+- OAC giữ bucket private trong khi CloudFront vẫn phân phối được nội dung.
+- Buổi bàn workshop chủ yếu là về phạm vi: nhóm cần một đề tài làm kịp và demo được, không phải hệ thống lớn nhất có thể.
+- Nhóm rời buổi họp với kiểm duyệt ảnh là hướng chính.
 
-### Chuyển sang tuần sau
+### Ghi chú cho tuần sau
 
-Nhóm chốt hướng kiểm duyệt ảnh cho workshop; tuần sau là trụ cột Security và chuẩn bị cho bài blog đầu tiên.
+Tuần sau là trụ cột Security. Tôi muốn nối nó với đề tài workshop sớm, vì proposal sẽ cần phần IAM và bảo vệ dữ liệu.

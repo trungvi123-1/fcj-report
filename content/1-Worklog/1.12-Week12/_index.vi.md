@@ -1,33 +1,33 @@
 ---
-title: "Worklog Tuần 12"
+title: "Tuần 12 – Nộp, sửa, dọn và re:Invent"
 date: 2026-11-30
 weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-### Trọng tâm tuần
+### Mục tiêu tuần
 
-Nộp workshop đúng hạn, theo dõi vòng đánh giá và khép lại giai đoạn build. Thứ Bảy tôi dự AWS re:Invent 2026 Watch & Build Party và tham gia mini-hackathon với Kiro.
+Nộp workshop đúng hạn, xử lý góp ý đánh giá và khép lại giai đoạn build. Thứ Bảy là AWS re:Invent 2026 Watch & Build Party.
 
-### Nhật ký theo ngày
+### Nhật ký công việc
 
-| Thứ | Công việc đã làm | Bắt đầu | Hoàn thành | Nguồn tài liệu |
+| Thứ | Nội dung | Bắt đầu | Hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| T2 30/11 | Nộp link workshop trên FCAJ Portal trước hạn và chia sẻ với nhóm, mentor để kiểm thử chéo. | 30/11/2026 | 30/11/2026 | <https://hcm-rules.awsfcaj.com/instructions> |
-| T3 01/12 | Theo dõi trạng thái đánh giá, đọc lại tài liệu với góc nhìn người làm lần đầu và bổ sung mục xử lý sự cố/FAQ. | 01/12/2026 | 01/12/2026 | <https://workshop-sample.awsfcaj.com/> |
-| T4 02/12 | Chỉnh sửa workshop theo góp ý của mentor và nộp lại link đã cập nhật. | 02/12/2026 | 02/12/2026 | <https://workshop-sample.awsfcaj.com/> |
-| T5 03/12 | Rà soát chéo website báo cáo của các thành viên, kiểm tra cả hai ngôn ngữ, liên kết và hình ảnh. | 03/12/2026 | 03/12/2026 | - |
-| T6 04/12 | Dọn dẹp tài nguyên AWS theo mục 5.7 của workshop và kiểm tra Billing để chắc chắn không còn gì chạy. | 04/12/2026 | 04/12/2026 | - |
-| T7 05/12 | Dự AWS re:Invent 2026 Watch & Build Party tại văn phòng AWS Việt Nam: phần chia sẻ về Kiro và AI-SDLC, sau đó là mini-hackathon fullstack 90 phút với Kiro; nhóm phải thu hẹp phạm vi và lặp nhanh. | 05/12/2026 | 05/12/2026 | - |
+| T2 30/11 | Nộp link workshop trên FCAJ Portal và chia sẻ với nhóm, mentor để kiểm thử chéo. | 30/11/2026 | 30/11/2026 | <https://hcm-rules.awsfcaj.com/instructions> |
+| T3 01/12 | Theo dõi trạng thái đánh giá, đọc lại hướng dẫn như người làm lần đầu và bổ sung mục xử lý sự cố/FAQ. | 01/12/2026 | 01/12/2026 | <https://workshop-sample.awsfcaj.com/> |
+| T4 02/12 | Chỉnh sửa workshop theo góp ý của mentor và nộp lại. | 02/12/2026 | 02/12/2026 | <https://workshop-sample.awsfcaj.com/> |
+| T5 03/12 | Rà soát chéo site báo cáo của các thành viên, kiểm tra hai ngôn ngữ, liên kết và hình ảnh. | 03/12/2026 | 03/12/2026 | - |
+| T6 04/12 | Dọn tài nguyên AWS theo mục 5.7 và kiểm tra Billing để chắc chắn không còn gì chạy. | 04/12/2026 | 04/12/2026 | <https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html> |
+| T7 05/12 | Dự AWS re:Invent 2026 Watch & Build Party: phần chia sẻ về Kiro và AI-SDLC, sau đó là mini-hackathon fullstack 90 phút với Kiro. | 05/12/2026 | 05/12/2026 | - |
 
-### Kết quả và bài học
+### Kết quả
 
-- Nộp trên Portal chưa phải là kết thúc; góp ý đánh giá mới là chỗ tài liệu thực sự tốt lên.
-- Checklist dọn dẹp là một phần của kiến trúc: biết cần xóa gì quan trọng như biết cần tạo gì.
-- Nhờ một bạn đọc hướng dẫn như người mới giúp lộ ra những bước tôi thấy hiển nhiên nhưng người đọc thì không.
-- Ở buổi xem re:Invent, quy trình của Kiro — brief → spec → task → code — là lời nhắc rằng viết workshop cũng cần kỷ luật tương tự.
+- Workshop đã nộp và được cải thiện qua vòng đánh giá.
+- Checklist dọn dẹp quan trọng như checklist build; Billing là bước kiểm tra cuối.
+- Đọc hướng dẫn như người mới giúp lộ ra vài bước chỉ có tác giả mới hiểu.
+- Quy trình Kiro — brief, spec, task, code — cho tôi một cách nghĩ mới khi viết lab guide.
 
-### Chuyển sang tuần sau
+### Ghi chú cho tuần sau
 
-Workshop đã nộp và tài nguyên đã dọn; tuần cuối dành cho việc nộp báo cáo cá nhân.
+Tuần cuối dành cho báo cáo cá nhân: sửa lần cuối, kiểm tra toàn bộ liên kết và nộp.
